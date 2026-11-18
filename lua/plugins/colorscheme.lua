@@ -48,7 +48,7 @@ local Catppuccin = {
 	priority = 1000,
 	lazy = false,
 	config = function()
-		vim.cmd.colorscheme("catppuccin")
+		vim.cmd.colorscheme("catppuccin-mocha")
 		-- vim.o.background="light"
 	end,
 }
@@ -83,10 +83,21 @@ local OneDark =
 	priority = 1000,
 	config = function()
 		require('onedark').setup {
-			style = 'warmer'
+			-- style = ''
 		}
 		require('onedark').load()
 	end
 }
 
-return OneDark
+local Moonfly =
+{
+	"bluz71/vim-moonfly-colors",
+	name = "moonfly",
+	lazy = false,
+	priority = 1000,
+	config = function()
+		vim.cmd.colorscheme("moonfly")
+	end
+}
+
+return Kanagawa
