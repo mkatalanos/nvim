@@ -1,6 +1,6 @@
 return {
 	"jpalardy/vim-slime",
-	ft = { "python", "julia", "bash", "zsh" },
+	ft = { "python", "julia", "bash", "zsh", "haskell" },
 	init = function()
 		vim.g.slime_target = "neovim"
 		vim.g.slime_no_mappings = true
@@ -8,6 +8,7 @@ return {
 	config = function()
 		vim.g.slime_suggest_default = true
 		vim.g.slime_menu_config = true
+		vim.g.slime_bracketed_paste = 1
 
 		local keymap = function(mode, keys, func, desc)
 			vim.keymap.set(mode, keys, func, { silent = false, desc = "Slime: " .. desc })

@@ -7,6 +7,7 @@ return { -- Autoformat
 			json = { "prettier" },
 			julia = { "runic" },
 			lua = { "stylua" },
+			markdown = { "prettier" },
 			python = { "autopep8" },
 			rust = { "rustfmt" },
 			yaml = { "prettier" },
