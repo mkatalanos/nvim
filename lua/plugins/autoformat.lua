@@ -14,7 +14,17 @@ return { -- Autoformat
 			xml = { "xmlformatter" },
 		},
 		default_format_opts = {
-			lsp_format = "fallback"
+			lsp_format = "fallback",
+		},
+	},
+	keys = {
+		{
+			"<F3>",
+			function()
+				require("conform").format({ async = true })
+			end,
+			mode = { "n", "v" },
+			desc = "Autoformat using Conform (LSP Fallback)",
 		},
 	},
 }

@@ -56,7 +56,7 @@ vim.lsp.config.pylsp = {
 		pylsp = {
 			plugins = {
 				pycodestyle = {
-					ignore = { "W391","E501" },
+					ignore = { "W391", "E501" },
 					maxLineLength = 88,
 				},
 			},
@@ -103,7 +103,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 		local builtin = require("telescope.builtin")
 		local lsp = vim.lsp.buf
-		local conform = require("conform")
 
 		map("K", function()
 			vim.lsp.buf.hover()
@@ -124,7 +123,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		map("<Leader>sd", builtin.lsp_document_symbols, "[D]ocument [S]ymbols")
 		map("<Leader>sw", builtin.lsp_dynamic_workspace_symbols, "[W]orkspace [S]ymbols")
 		map("<F2>", lsp.rename, "Rename variable")
-		map("<F3>", conform.format, "Autoformat using Conform (LSP Fallback)")
 		map("<LocalLeader><F3>", lsp.format, "Autoformat using LSP only")
 		map("<M-CR>", lsp.code_action, "Code action")
 
