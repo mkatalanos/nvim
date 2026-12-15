@@ -11,6 +11,7 @@ return { -- Autoformat
 			python = { "autopep8" },
 			rust = { "rustfmt" },
 			yaml = { "prettier" },
+			xml = { "xmlformatter" },
 		},
 		default_format_opts = {
 			lsp_format = "fallback"

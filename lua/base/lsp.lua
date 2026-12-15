@@ -56,8 +56,8 @@ vim.lsp.config.pylsp = {
 		pylsp = {
 			plugins = {
 				pycodestyle = {
-					ignore = { "W391" },
-					maxLineLength = 80,
+					ignore = { "W391","E501" },
+					maxLineLength = 88,
 				},
 			},
 		},
