@@ -1,6 +1,5 @@
-require("base.base")
+require("base.settings")
 require("base.autocommands")
-require("base.commands")
 require("base.bootstrap")
 require("base.lsp")
 require("base.keybindings")

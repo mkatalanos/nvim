@@ -1,14 +1,6 @@
--- Some remaps are stolen from the primeagen
-
 -- Move visual selection using J K
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
 vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
-
--- Paste without deleting buffer
-vim.keymap.set("x", "<LocalLeader>p", [["_dP]])
-
--- Copy to clipboard
-vim.keymap.set({ "n", "v" }, "<Leader>y", [["+y]])
 
 -- Delete to void
 vim.keymap.set({ "n", "v" }, "<LocalLeader>d", [["_d]])
@@ -17,7 +9,6 @@ vim.keymap.set({ "n", "v" }, "<LocalLeader>d", [["_d]])
 vim.keymap.set("n", "Q", ":qa!<CR>", { remap = true })
 
 -- Commenting
-
 vim.keymap.set("n", "<C-_>", "gcc", { remap = true })
 vim.keymap.set("n", "<C-/>", "gcc", { remap = true })
 vim.keymap.set("v", "<C-_>", "gc", { remap = true })
@@ -68,9 +59,6 @@ vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]], { desc = "Exit Terminal Mode" })
 vim.keymap.set("n", "<leader>tt", [[:tabnew +terminal<CR>]], { desc = "Launch terminal in new tab" })
 vim.keymap.set("n", "<leader>tv", [[:vs +terminal<CR>]], { desc = "Launch terminal in new vertical split" })
 vim.keymap.set("n", "<leader>ts", [[:sp +terminal<CR>]], { desc = "Launch terminal in new split" })
-
--- NOHL on Escape
-vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
 
 -- Quick move to other splits
 vim.keymap.set("n", "<C-Left>", "<C-w><C-h>", { desc = "Move focus to the left window" })

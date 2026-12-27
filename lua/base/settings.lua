@@ -17,10 +17,6 @@ o.showmode = false
 o.hlsearch = true
 o.winborder = "rounded"
 
--- Colours
-o.termguicolors = true
-o.background = "dark"
-
 -- Decrease update time
 o.timeoutlen = 1000
 o.updatetime = 200
@@ -60,7 +56,7 @@ o.smartcase = true
 o.exrc = true
 
 -- Set default tex flavour
-vim.g.tex_flavor = "latex"
+g.tex_flavor = "latex"
 
 -- Clipboard
 if vim.env.WAYLAND_DISPLAY then
