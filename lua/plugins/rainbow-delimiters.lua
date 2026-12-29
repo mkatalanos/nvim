@@ -3,7 +3,7 @@ return {
 	dependencies = { "nvim-treesitter/nvim-treesitter" },
 	init = function()
 		vim.g.rainbow_delimiters = {
-			blacklist = { "vim", "vimdoc", "lua" },
+			blacklist = { "vim", "vimdoc", "help", "lua" },
 		}
 	end,
 }
