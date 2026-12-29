@@ -14,6 +14,7 @@ return {
 			"haskell",
 			"json",
 			"julia",
+			"lean",
 			"lua",
 			"markdown",
 			"markdown_inline",
