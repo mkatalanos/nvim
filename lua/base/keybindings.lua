@@ -5,6 +5,14 @@ vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
 -- Delete to void
 vim.keymap.set({ "n", "v" }, "<LocalLeader>d", [["_d]])
 
+-- Copy to clipboard
+vim.keymap.set({ "n", "x" }, "<leader>y", '"+y')
+
+-- Copy the entire current line.
+vim.keymap.set("n", "<leader>Y", '"+yy', {
+	desc = "Copy line to system clipboard",
+})
+
 -- Quit all
 vim.keymap.set("n", "Q", ":qa!<CR>", { remap = true })
 
